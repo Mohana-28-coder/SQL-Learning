@@ -1,0 +1,6 @@
+SELECT A.emp_name AS Employee,
+       B.emp_name AS Colleague
+FROM Employee A
+JOIN Employee B
+ON A.dept_id = B.dept_id
+WHERE A.emp_id <> B.emp_id;
