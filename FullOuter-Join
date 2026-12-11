@@ -1,0 +1,4 @@
+SELECT Employee.emp_name, Department.dept_name
+FROM Employee
+FULL OUTER JOIN Department
+ON Employee.dept_id = Department.dept_id;
