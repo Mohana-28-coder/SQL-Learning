@@ -1,0 +1,3 @@
+SELECT Employee.emp_name, Department.dept_name
+FROM Employee
+CROSS JOIN Department;
